@@ -1,0 +1,30 @@
+[
+  {
+    "owner": "freeCodeCamp",
+    "name": "freeCodeCamp",
+    "description": "The open-source community that helps people learn to code.",
+    "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+    "language": "TypeScript"
+  },
+  {
+    "owner": "vitejs",
+    "name": "vite",
+    "description": "Next generation frontend tooling for the web.",
+    "url": "https://github.com/vitejs/vite",
+    "language": "TypeScript"
+  },
+  {
+    "owner": "microsoft",
+    "name": "TypeScript",
+    "description": "TypeScript is a strongly typed programming language that builds on JavaScript.",
+    "url": "https://github.com/microsoft/TypeScript",
+    "language": "TypeScript"
+  },
+  {
+    "owner": "sindresorhus",
+    "name": "ky",
+    "description": "Tiny and elegant HTTP client based on the Fetch API.",
+    "url": "https://github.com/sindresorhus/ky",
+    "language": "JavaScript"
+  }
+]
